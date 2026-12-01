@@ -8,11 +8,12 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return """
-                JWT Authentication API is running.
-
-                Swagger UI:
-                /swagger-ui/index.html
-                """;
+//        return """
+//                JWT Authentication API is running.
+//
+//                Swagger UI:
+//                /swagger-ui/index.html
+//                """;
+    	return "redirect:/swagger-ui/index.html";
     }
 }

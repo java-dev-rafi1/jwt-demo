@@ -59,9 +59,4 @@ public class AuthController {
 
 	}
 
-	@GetMapping("/")
-	public String home() {
-		return "JWT Auth Backend is running. Swagger: /swagger-ui/index.html";
-	}
-
 }
